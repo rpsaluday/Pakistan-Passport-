@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pakistan Passport — Visa Requirements</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #00c853;
+    --blue: #2979ff;
+    --gold: #ffc400;
+    --orange: #ff6d00;
+    --dark: #050810;
+    --card: rgba(255,255,255,0.04);
+    --border: rgba(255,255,255,0.08);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--dark);
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    text-align: center;
+    padding: 80px 20px 40px;
+    position: relative;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(0,200,83,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-label {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 6px;
+    color: #00c853;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(28px, 6vw, 64px);
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.1;
+    background: linear-gradient(135deg, #fff 40%, rgba(255,255,255,0.5));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero h1 span {
+    background: linear-gradient(135deg, #00c853, #69f0ae);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero-sub {
+    margin-top: 16px;
+    font-size: 15px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 1px;
+  }
+
+  /* ── SECTION ── */
+  .section {
+    padding: 60px 20px 80px;
+    position: relative;
+  }
+  .section-title {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .section-title h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(18px, 4vw, 32px);
+    font-weight: 700;
+    letter-spacing: 3px;
+  }
+  .section-title p {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 6px;
+    opacity: 0.45;
+    text-transform: uppercase;
+  }
+  .title-line {
+    width: 60px;
+    height: 2px;
+    margin: 12px auto 0;
+    border-radius: 2px;
+  }
+
+  /* ── COLORS PER SECTION ── */
+  .sec-green .section-title h2 { color: var(--green); }
+  .sec-green .title-line { background: var(--green); }
+  .sec-green .orbit-ring { border-color: rgba(0,200,83,0.18); }
+  .sec-green .orbit-ring.r1 { border-color: rgba(0,200,83,0.25); }
+  .sec-green .center-badge { border-color: rgba(0,200,83,0.5); box-shadow: 0 0 40px rgba(0,200,83,0.2); }
+  .sec-green .country-pill { background: rgba(0,200,83,0.12); border-color: rgba(0,200,83,0.3); }
+  .sec-green .country-pill:hover { background: rgba(0,200,83,0.25); border-color: var(--green); }
+
+  .sec-blue .section-title h2 { color: #64b5f6; }
+  .sec-blue .title-line { background: #64b5f6; }
+  .sec-blue .orbit-ring { border-color: rgba(41,121,255,0.18); }
+  .sec-blue .orbit-ring.r1 { border-color: rgba(41,121,255,0.28); }
+  .sec-blue .center-badge { border-color: rgba(41,121,255,0.5); box-shadow: 0 0 40px rgba(41,121,255,0.2); }
+  .sec-blue .country-pill { background: rgba(41,121,255,0.12); border-color: rgba(41,121,255,0.3); }
+  .sec-blue .country-pill:hover { background: rgba(41,121,255,0.25); border-color: var(--blue); }
+
+  .sec-gold .section-title h2 { color: var(--gold); }
+  .sec-gold .title-line { background: var(--gold); }
+  .sec-gold .orbit-ring { border-color: rgba(255,196,0,0.15); }
+  .sec-gold .orbit-ring.r1 { border-color: rgba(255,196,0,0.25); }
+  .sec-gold .center-badge { border-color: rgba(255,196,0,0.5); box-shadow: 0 0 40px rgba(255,196,0,0.2); }
+  .sec-gold .country-pill { background: rgba(255,196,0,0.1); border-color: rgba(255,196,0,0.3); }
+  .sec-gold .country-pill:hover { background: rgba(255,196,0,0.22); border-color: var(--gold); }
+
+  .sec-orange .section-title h2 { color: var(--orange); }
+  .sec-orange .title-line { background: var(--orange); }
+  .sec-orange .orbit-ring { border-color: rgba(255,109,0,0.15); }
+  .sec-orange .orbit-ring.r1 { border-color: rgba(255,109,0,0.25); }
+  .sec-orange .center-badge { border-color: rgba(255,109,0,0.5); box-shadow: 0 0 40px rgba(255,109,0,0.2); }
+  .sec-orange .country-pill { background: rgba(255,109,0,0.1); border-color: rgba(255,109,0,0.3); }
+  .sec-orange .country-pill:hover { background: rgba(255,109,0,0.22); border-color: var(--orange); }
+
+  /* ── ORBIT SYSTEM ── */
+  .orbit-scene {
+    position: relative;
+    width: min(600px, 92vw);
+    height: min(600px, 92vw);
+    margin: 40px auto 0;
+  }
+
+  .orbit-ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .orbit-ring.r1 { width: 72%; height: 72%; }
+  .orbit-ring.r2 { width: 100%; height: 100%; }
+
+  /* Center badge */
+  .center-badge {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 110px; height: 110px;
+    border-radius: 50%;
+    border: 2px solid;
+    background: rgba(10,14,30,0.95);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    z-index: 10;
+    gap: 4px;
+  }
+  .center-badge .flag { font-size: 32px; line-height: 1; }
+  .center-badge .label {
+    font-family: 'Cinzel', serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    opacity: 0.7;
+    text-transform: uppercase;
+  }
+
+  /* Spinning tracks */
+  .orbit-track {
+    position: absolute;
+    border-radius: 50%;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    animation: spin linear infinite;
+  }
+  .orbit-track.track-inner {
+    width: 72%; height: 72%;
+    animation-duration: 30s;
+  }
+  .orbit-track.track-outer {
+    width: 100%; height: 100%;
+    animation-duration: 50s;
+    animation-direction: reverse;
+  }
+  @keyframes spin {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to   { transform: translate(-50%, -50%) rotate(360deg); }
+  }
+
+  /* Pills on orbit */
+  .orbit-node {
+    position: absolute;
+    top: 50%; left: 50%;
+  }
+
+  .country-pill {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    border: 1px solid;
+    border-radius: 20px;
+    padding: 5px 10px;
+    white-space: nowrap;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: default;
+    transition: all 0.2s;
+    backdrop-filter: blur(4px);
+    /* counter-rotate so text stays upright */
+    display: flex; align-items: center; gap: 5px;
+  }
+  .pill-flag { font-size: 13px; }
+
+  /* Section divider */
+  .divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent);
+    margin: 0 auto;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.2);
+    letter-spacing: 1px;
+  }
+  footer span { color: rgba(255,255,255,0.4); }
+
+  /* Stars bg */
+  .stars {
+    position: fixed; inset: 0;
+    pointer-events: none; z-index: -1;
+    overflow: hidden;
+  }
+  .star {
+    position: absolute;
+    width: 1px; height: 1px;
+    background: rgba(255,255,255,0.6);
+    border-radius: 50%;
+    animation: twinkle 3s infinite alternate;
+  }
+  @keyframes twinkle {
+    from { opacity: 0.2; }
+    to   { opacity: 0.9; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Stars background -->
+<div class="stars" id="stars"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-label">Passport Travel Guide 2026</div>
+  <h1>Pakistan Passport<br><span>Visa Requirements</span></h1>
+  <p class="hero-sub">Pakistani Nationals · UAE Residents · 4 Categories</p>
+</div>
+
+<!-- SECTION 1 — VISA FREE -->
+<section class="section sec-green" id="s1">
+  <div class="section-title">
+    <h2>VISA FREE</h2>
+    <p>No application required · Direct entry</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="orbit-scene" id="orbit-green">
+    <div class="orbit-ring r1"></div>
+    <div class="orbit-ring r2"></div>
+    <div class="center-badge">
+      <span class="flag">🇵🇰</span>
+      <span class="label">Pakistan</span>
+    </div>
+    <div class="orbit-track track-inner" id="inner-green"></div>
+    <div class="orbit-track track-outer" id="outer-green"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SECTION 2 — eVISA -->
+<section class="section sec-blue" id="s2">
+  <div class="section-title">
+    <h2>eVISA</h2>
+    <p>Online application · No embassy visit</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="orbit-scene" id="orbit-blue">
+    <div class="orbit-ring r1"></div>
+    <div class="orbit-ring r2"></div>
+    <div class="center-badge">
+      <span class="flag">🇵🇰</span>
+      <span class="label">Pakistan</span>
+    </div>
+    <div class="orbit-track track-inner" id="inner-blue"></div>
+    <div class="orbit-track track-outer" id="outer-blue"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SECTION 3 — VOA -->
+<section class="section sec-gold" id="s3">
+  <div class="section-title">
+    <h2>VISA ON ARRIVAL</h2>
+    <p>Get visa at airport · No advance application</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="orbit-scene" id="orbit-gold">
+    <div class="orbit-ring r1"></div>
+    <div class="orbit-ring r2"></div>
+    <div class="center-badge">
+      <span class="flag">🇵🇰</span>
+      <span class="label">Pakistan</span>
+    </div>
+    <div class="orbit-track track-inner" id="inner-gold"></div>
+    <div class="orbit-track track-outer" id="outer-gold"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SECTION 4 — ETA -->
+<section class="section sec-orange" id="s4">
+  <div class="section-title">
+    <h2>ETA / SPECIAL</h2>
+    <p>Electronic Travel Authorization · Online pre-registration</p>
+    <div class="title-line"></div>
+  </div>
+  <div class="orbit-scene" id="orbit-orange">
+    <div class="orbit-ring r1"></div>
+    <div class="orbit-ring r2"></div>
+    <div class="center-badge">
+      <span class="flag">🇵🇰</span>
+      <span class="label">Pakistan</span>
+    </div>
+    <div class="orbit-track track-inner" id="inner-orange"></div>
+    <div class="orbit-track track-outer" id="outer-orange"></div>
+  </div>
+</section>
+
+<footer>
+  Data source: Passport Index 2026 &nbsp;·&nbsp; <span>Pakistani Passport + UAE Emirates ID</span><br>
+  Visa policies may change — always verify before travel
+</footer>
+
+<script>
+// ── DATA ──
+const data = {
+  green: [
+    { flag: '🇧🇧', name: 'Barbados', days: '90' },
+    { flag: '🇩🇲', name: 'Dominica', days: '180' },
+    { flag: '🇬🇲', name: 'Gambia', days: '90' },
+    { flag: '🇭🇹', name: 'Haiti', days: '90' },
+    { flag: '🇫🇲', name: 'Micronesia', days: '30' },
+    { flag: '🇷🇼', name: 'Rwanda', days: '30' },
+    { flag: '🇻🇨', name: 'St. Vincent', days: '90' },
+    { flag: '🇹🇹', name: 'Trinidad', days: '—' },
+    { flag: '🇻🇺', name: 'Vanuatu', days: '120' },
+  ],
+  blue: [
+    { flag: '🇦🇿', name: 'Azerbaijan', days: '30' },
+    { flag: '🇧🇴', name: 'Bolivia', days: '—' },
+    { flag: '🇧🇮', name: 'Burundi', days: '30' },
+    { flag: '🇰🇭', name: 'Cambodia', days: '30' },
+    { flag: '🇨🇩', name: 'Congo DR', days: '7' },
+    { flag: '🇩🇯', name: 'Djibouti', days: '90' },
+    { flag: '🇬🇶', name: 'Eq. Guinea', days: '—' },
+    { flag: '🇪🇹', name: 'Ethiopia', days: '90' },
+    { flag: '🇬🇦', name: 'Gabon', days: '90' },
+    { flag: '🇬🇳', name: 'Guinea', days: '90' },
+    { flag: '🇲🇬', name: 'Madagascar', days: '90' },
+    { flag: '🇲🇾', name: 'Malaysia', days: '30' },
+    { flag: '🇲🇷', name: 'Mauritania', days: '90' },
+    { flag: '🇳🇬', name: 'Nigeria', days: '90' },
+    { flag: '🇸🇱', name: 'Sierra Leone', days: '30' },
+    { flag: '🇸🇸', name: 'South Sudan', days: '90' },
+    { flag: '🇸🇷', name: 'Suriname', days: '90' },
+    { flag: '🇹🇬', name: 'Togo', days: '15' },
+    { flag: '🇺🇬', name: 'Uganda', days: '—' },
+    { flag: '🇻🇳', name: 'Viet Nam', days: '90' },
+  ],
+  gold: [
+    { flag: '🇰🇲', name: 'Comoros', days: '45' },
+    { flag: '🇬🇼', name: 'Guinea-Bissau', days: '90' },
+    { flag: '🇲🇻', name: 'Maldives', days: '30' },
+    { flag: '🇳🇵', name: 'Nepal', days: '150' },
+    { flag: '🇵🇼', name: 'Palau', days: '30' },
+    { flag: '🇼🇸', name: 'Samoa', days: '90' },
+    { flag: '🇸🇳', name: 'Senegal', days: '30' },
+    { flag: '🇸🇱', name: 'Sierra Leone', days: '30' },
+    { flag: '🇹🇱', name: 'Timor-Leste', days: '30' },
+    { flag: '🇹🇻', name: 'Tuvalu', days: '30' },
+  ],
+  orange: [
+    { flag: '🇨🇮', name: "Côte d'Ivoire", days: '90' },
+    { flag: '🇰🇪', name: 'Kenya', days: '90' },
+    { flag: '🇸🇨', name: 'Seychelles', days: '90' },
+    { flag: '🇱🇰', name: 'Sri Lanka', days: '30' },
+  ],
+};
+
+// ── PILL BUILDER ──
+function buildOrbit(trackInnerId, trackOuterId, items) {
+  const inner = document.getElementById(trackInnerId);
+  const outer = document.getElementById(trackOuterId);
+
+  // Split items between two orbits
+  const half = Math.ceil(items.length / 2);
+  const innerItems = items.slice(0, half);
+  const outerItems = items.slice(half);
+
+  function placePills(track, pills) {
+    const n = pills.length;
+    pills.forEach((item, i) => {
+      const angle = (360 / n) * i; // degrees on the track
+      const rad = angle * Math.PI / 180;
+
+      // node sits on the circumference of the track
+      // track width = 100%, so radius = 50% of track size
+      // we place node at angle, then counter-rotate pill
+      const node = document.createElement('div');
+      node.className = 'orbit-node';
+      // position at edge of this track circle
+      // track is 100% of its own size; radius = 50%
+      const r = 50; // percent
+      const x = 50 + r * Math.cos(rad - Math.PI/2);
+      const y = 50 + r * Math.sin(rad - Math.PI/2);
+      node.style.cssText = `left:${x}%;top:${y}%;`;
+
+      const pill = document.createElement('div');
+      pill.className = 'country-pill';
+      // counter-rotate: we need to undo the track rotation dynamically
+      pill.dataset.angle = angle;
+      pill.dataset.startAngle = angle;
+
+      const daysStr = item.days !== '—' ? `<span style="opacity:0.55;font-size:9px;"> ${item.days}d</span>` : '';
+      pill.innerHTML = `<span class="pill-flag">${item.flag}</span>${item.name}${daysStr}`;
+
+      node.appendChild(pill);
+      track.appendChild(node);
+    });
+  }
+
+  placePills(inner, innerItems);
+  placePills(outer, outerItems);
+}
+
+buildOrbit('inner-green', 'outer-green', data.green);
+buildOrbit('inner-blue',  'outer-blue',  data.blue);
+buildOrbit('inner-gold',  'outer-gold',  data.gold);
+buildOrbit('inner-orange','outer-orange',data.orange);
+
+// ── Counter-rotate pills so text stays upright ──
+function counterRotate() {
+  // inner tracks: 30s clockwise → +360/30 deg/s = 12 deg/s
+  // outer tracks: 50s counter-clockwise → -(-360/50) = +7.2 deg/s
+
+  const innerSpeed = 360 / 30; // deg per second
+  const outerSpeed = -(360 / 50); // reversed
+
+  const tracks = document.querySelectorAll('.orbit-track');
+  tracks.forEach(track => {
+    const isOuter = track.classList.contains('track-outer');
+    const speed = isOuter ? outerSpeed : innerSpeed;
+    const pills = track.querySelectorAll('.country-pill');
+    pills.forEach(pill => {
+      // We read the computed rotation of the track via animation
+      // Simpler: use CSS animation-play-state and just animate counter
+      pill.style.display = 'flex';
+    });
+  });
+}
+counterRotate();
+
+// Real-time counter-rotation using requestAnimationFrame
+let startTime = null;
+function animate(ts) {
+  if (!startTime) startTime = ts;
+  const elapsed = (ts - startTime) / 1000; // seconds
+
+  const innerDeg = (elapsed * 360 / 30) % 360;
+  const outerDeg = -(elapsed * 360 / 50) % 360; // outer spins reverse
+
+  // For each section
+  ['green','blue','gold','orange'].forEach(color => {
+    const inner = document.getElementById(`inner-${color}`);
+    const outer = document.getElementById(`outer-${color}`);
+
+    inner.querySelectorAll('.country-pill').forEach(pill => {
+      pill.style.transform = `translate(-50%, -50%) rotate(${-innerDeg}deg)`;
+    });
+    outer.querySelectorAll('.country-pill').forEach(pill => {
+      pill.style.transform = `translate(-50%, -50%) rotate(${-outerDeg}deg)`;
+    });
+  });
+
+  requestAnimationFrame(animate);
+}
+requestAnimationFrame(animate);
+
+// ── Stars ──
+const starsEl = document.getElementById('stars');
+for (let i = 0; i < 120; i++) {
+  const s = document.createElement('div');
+  s.className = 'star';
+  s.style.cssText = `
+    left:${Math.random()*100}%;
+    top:${Math.random()*100}%;
+    animation-delay:${Math.random()*3}s;
+    animation-duration:${2+Math.random()*3}s;
+    width:${Math.random()<0.3?2:1}px;
+    height:${Math.random()<0.3?2:1}px;
+    opacity:${0.2+Math.random()*0.5};
+  `;
+  starsEl.appendChild(s);
+}
+</script>
+</body>
+</html>
